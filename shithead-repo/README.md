@@ -1,6 +1,4 @@
-# How to not be shit at Shithead: code
-
-This is the code for the Section 5 of our Game Theory group report.
+# Section 5 code
 
 ## Contents
 
