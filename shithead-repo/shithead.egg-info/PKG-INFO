@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: shithead
+Version: 0.1.0
+Summary: Code for the 'Comparison with Optimal Play' section of our Shithead report.
+Requires-Python: >=3.9
